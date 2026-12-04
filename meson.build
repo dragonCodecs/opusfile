@@ -123,7 +123,7 @@ if get_option('http')
 
 	# https://github.com/microsoft/vcpkg/issues/29582
 	# https://github.com/openssl/openssl/issues/8562
-	openssl = dependency('openssl', version: '< 1.1.0', required: false, disabler: true)
+	openssl = dependency('openssl', version: '>= 1.1.0', required: false, disabler: true)
 
 	opusurl_deps = [
 		opusfile_dep,
